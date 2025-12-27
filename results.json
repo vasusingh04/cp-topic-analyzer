@@ -1,0 +1,155 @@
+{
+  "handle": "vasusingh004",
+  "topics": [
+    {
+      "accepted": 1,
+      "accuracy": 12.5,
+      "attempts": 8,
+      "tag": "shortest paths"
+    },
+    {
+      "accepted": 0,
+      "accuracy": 0.0,
+      "attempts": 12,
+      "tag": "trees"
+    },
+    {
+      "accepted": 10,
+      "accuracy": 21.27659574468085,
+      "attempts": 47,
+      "tag": "games"
+    },
+    {
+      "accepted": 2,
+      "accuracy": 5.882352941176471,
+      "attempts": 34,
+      "tag": "interactive"
+    },
+    {
+      "accepted": 22,
+      "accuracy": 35.483870967741936,
+      "attempts": 62,
+      "tag": "number theory"
+    },
+    {
+      "accepted": 16,
+      "accuracy": 20.77922077922078,
+      "attempts": 77,
+      "tag": "two pointers"
+    },
+    {
+      "accepted": 3,
+      "accuracy": 25.0,
+      "attempts": 12,
+      "tag": "ternary search"
+    },
+    {
+      "accepted": 1,
+      "accuracy": 100.0,
+      "attempts": 1,
+      "tag": "flows"
+    },
+    {
+      "accepted": 2,
+      "accuracy": 5.714285714285714,
+      "attempts": 35,
+      "tag": "dfs and similar"
+    },
+    {
+      "accepted": 19,
+      "accuracy": 28.35820895522388,
+      "attempts": 67,
+      "tag": "strings"
+    },
+    {
+      "accepted": 3,
+      "accuracy": 10.0,
+      "attempts": 30,
+      "tag": "graphs"
+    },
+    {
+      "accepted": 50,
+      "accuracy": 23.25581395348837,
+      "attempts": 215,
+      "tag": "brute force"
+    },
+    {
+      "accepted": 19,
+      "accuracy": 17.757009345794394,
+      "attempts": 107,
+      "tag": "data structures"
+    },
+    {
+      "accepted": 35,
+      "accuracy": 35.35353535353536,
+      "attempts": 99,
+      "tag": "sortings"
+    },
+    {
+      "accepted": 55,
+      "accuracy": 22.448979591836736,
+      "attempts": 245,
+      "tag": "constructive algorithms"
+    },
+    {
+      "accepted": 23,
+      "accuracy": 19.82758620689655,
+      "attempts": 116,
+      "tag": "binary search"
+    },
+    {
+      "accepted": 103,
+      "accuracy": 27.176781002638524,
+      "attempts": 379,
+      "tag": "math"
+    },
+    {
+      "accepted": 13,
+      "accuracy": 30.232558139534884,
+      "attempts": 43,
+      "tag": "combinatorics"
+    },
+    {
+      "accepted": 25,
+      "accuracy": 15.151515151515152,
+      "attempts": 165,
+      "tag": "dp"
+    },
+    {
+      "accepted": 0,
+      "accuracy": 0.0,
+      "attempts": 11,
+      "tag": "divide and conquer"
+    },
+    {
+      "accepted": 5,
+      "accuracy": 31.25,
+      "attempts": 16,
+      "tag": "geometry"
+    },
+    {
+      "accepted": 69,
+      "accuracy": 26.64092664092664,
+      "attempts": 259,
+      "tag": "implementation"
+    },
+    {
+      "accepted": 12,
+      "accuracy": 21.05263157894737,
+      "attempts": 57,
+      "tag": "bitmasks"
+    },
+    {
+      "accepted": 2,
+      "accuracy": 13.333333333333334,
+      "attempts": 15,
+      "tag": "dsu"
+    },
+    {
+      "accepted": 123,
+      "accuracy": 22.082585278276483,
+      "attempts": 557,
+      "tag": "greedy"
+    }
+  ]
+}

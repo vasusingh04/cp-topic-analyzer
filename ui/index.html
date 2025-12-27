@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CP Topic Analysis</title>
+</head>
+<body>
+  <h2>Competitive Programming Topic Analysis</h2>
+  <h3 id="username"></h3>
+
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Tag</th>
+      <th>Attempts</th>
+      <th>Accepted</th>
+      <th>Accuracy (%)</th>
+    </tr>
+    <tbody id="rows"></tbody>
+  </table>
+
+<script>
+  fetch('../results.json')
+    .then(r => r.json())
+    .then(data => {
+      document.getElementById('username').innerText =
+        "Codeforces Handle: " + data.handle;
+
+      const tbody = document.getElementById('rows');
+      data.topics.forEach(t => {
+        tbody.innerHTML +=
+          `<tr>
+            <td>${t.tag}</td>
+            <td>${t.attempts}</td>
+            <td>${t.accepted}</td>
+            <td>${t.accuracy.toFixed(2)}</td>
+          </tr>`;
+      });
+    });
+</script>
+
+</body>
+</html>
